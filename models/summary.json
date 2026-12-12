@@ -3,7 +3,7 @@
   "train_samples": 12000,
   "test_samples": 3000,
   "vocab_size": 10000,
-  "timestamp": "2026-10-19 16:15:55",
+  "timestamp": "2026-12-12 16:58:30",
   "metrics": {
     "Logistic Regression": {
       "accuracy": 0.8787,
@@ -21,28 +21,8 @@
           1360
         ]
       ],
-      "training_time_seconds": 0.149,
-      "inference_time_seconds": 0.002,
-      "test_samples": 3000
-    },
-    "Multinomial Naive Bayes": {
-      "accuracy": 0.858,
-      "precision": 0.8536,
-      "recall": 0.8682,
-      "f1_score": 0.8609,
-      "roc_auc": 0.9348,
-      "confusion_matrix": [
-        [
-          1256,
-          226
-        ],
-        [
-          200,
-          1318
-        ]
-      ],
-      "training_time_seconds": 0.007,
-      "inference_time_seconds": 0.005,
+      "training_time_seconds": 0.196,
+      "inference_time_seconds": 0.004,
       "test_samples": 3000
     }
   }
