@@ -15,8 +15,8 @@
         1360
       ]
     ],
-    "training_time_seconds": 0.196,
-    "inference_time_seconds": 0.004,
+    "training_time_seconds": 0.078,
+    "inference_time_seconds": 0.001,
     "test_samples": 3000
   }
 }
